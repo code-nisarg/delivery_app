@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Layer</string>
+    <string name="title_activity_main">Layer</string>
+    <string name="package_name">com.layer.prints</string>
+    <string name="custom_url_scheme">com.layer.prints</string>
+</resources>
